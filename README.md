@@ -613,6 +613,12 @@ Known gaps, stated plainly:
 
 See [`ARCHITECTURE.md`](./ARCHITECTURE.md) §13a for the full deferred list.
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 [Apache-2.0](./LICENSE). See [`NOTICE`](./NOTICE).
